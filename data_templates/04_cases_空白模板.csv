@@ -1,0 +1,1 @@
+case_id,shop_id,product_id,category,is_violation,label_l1,label_l2,title,desc_text,ocr_text,asr_text,reject_reason,rule_ids,quality_flag,reviewed_at,media_path,备注
