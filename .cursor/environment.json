@@ -1,0 +1,4 @@
+{
+  "name": "Python learning notes",
+  "install": "python3 --version && python3 -m pip --version"
+}
